@@ -54,7 +54,7 @@ The Scholarship of Teaching and Learning (SoTL) connects my teaching practice wi
   <a href="#references">References</a>
 </div>
 
-**Abstract.** Peer feedback after entrepreneurial pitches can offer students opportunities to improve their ideas and presentation skills, yet an open invitation to comment does not necessarily elicit specific, critical or diverse feedback. To address this classroom problem, I introduced role cards that assign complementary perspectives to audience members. I evaluated the format in two entrepreneurship course cohorts using ten six-point Likert-type items, a preference question and three open questions. Each cohort contributed 18 votes per scaled item. Agreement across items was high in both cohorts (84.4% and 86.7%); 88.9% in each cohort endorsed gaining new perspectives and asking role-specific questions. Preference for the cards decreased from 88.2% to 72.2%, and perceived transfer to sessions without cards was less consistent than immediate benefits. Qualitative responses suggest a tension between focused individual attention, collective diversity of perspectives and freedom to contribute. Role cards may provide a useful temporary support for peer feedback, but whether they develop autonomous feedback competence remains to be established.
+**Abstract.** Peer feedback after entrepreneurial pitches can offer students opportunities to improve their ideas and presentation skills, yet an open invitation to comment does not necessarily elicit specific, critical or diverse feedback. To address this classroom problem, I introduced role cards that assign complementary perspectives to audience members. Two exploratory course evaluations were conducted in an English-language summer cohort (A–B–B–B) and a German-language winter cohort (A–B–A–B), using ten six-point Likert-type items, a preference question and three open questions. Each cohort contributed 18 votes per scaled item. Agreement across items accounted for 84.4% of summer votes and 86.7% of winter votes. In each cohort, 88.9% of votes on each of the two perspective-taking items indicated agreement. Role cards were preferred by 15/17 summer respondents (88.2%) and 13/18 winter respondents (72.2%). Responses concerning later use without cards were heterogeneous. The open responses suggest possible tensions between focused individual attention, collective perspective diversity and freedom to contribute. The different cohorts, course languages and implementation sequences preclude attributing observed contrasts to any one factor. The findings inform the next design iteration; the development of autonomous feedback competence remains to be investigated.
 
 **Keywords:** entrepreneurship education; peer feedback; role cards; perspective-taking; feedback literacy; scaffolding
 
@@ -96,14 +96,16 @@ Students are encouraged to ask questions and formulate feedback from their assig
 
 ### 2.2 Evaluation design and implementation
 
-The format was evaluated in two successive Entrepreneurship course cohorts. In summer, the role cards were introduced for the first pitch and not explicitly used in the subsequent sessions. In winter, I used the cards in the first (business idea) and third (market analysis) pitch sessions, interspersed with open-feedback sessions. This iterative change was intended to provide another opportunity to practise the role perspectives and to explore perceived carry-over. It is not a randomized or counterbalanced experimental design.
+The format was evaluated in two successive Entrepreneurship course cohorts: an English-language summer course with international students and a German-language winter course. In summer, the role cards were introduced for the first pitch and not explicitly used in subsequent sessions. In winter, I used the cards in the first (business idea) and third (market analysis) pitch sessions, interspersed with open-feedback sessions. This iterative change was intended to provide another opportunity to practise the role perspectives and to explore perceived carry-over. The evaluation is an exploratory, two-cohort post-implementation study, not a randomized, counterbalanced or controlled experiment. Cohort membership, course language and implementation sequence vary together; the study does not identify their separate contributions.
+
+The inquiry is compatible with an Educational Design Research (EDR) orientation (McKenney & Reeves, 2021), in which authentic teaching problems motivate iterative design, evaluation and reflection. I use EDR as a framework for developing the next cycle, rather than claiming that the existing evaluations were prospectively designed as a complete EDR study.
 
 <div class="table-responsive">
 <table class="sotl-design" aria-label="Role card and open feedback sequence for summer and winter 2026">
 <thead><tr><th scope="col">Cohort</th><th scope="col">Pitch 1</th><th scope="col">Pitch 2</th><th scope="col">Pitch 3</th><th scope="col">Pitch 4</th></tr></thead>
 <tbody>
-<tr><th scope="row">Summer 2026</th><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td></tr>
-<tr><th scope="row">Winter 2026</th><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td></tr>
+<tr><th scope="row">Summer 2026<br><small>English</small></th><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td></tr>
+<tr><th scope="row">Winter 2026<br><small>German</small></th><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td><td><span class="sotl-condition sotl-a"><strong>A</strong>Role cards</span></td><td><span class="sotl-condition sotl-b"><strong>B</strong>Open feedback</span></td></tr>
 </tbody></table>
 </div>
 
@@ -111,7 +113,7 @@ The format was evaluated in two successive Entrepreneurship course cohorts. In s
 
 ### 2.3 Data collection
 
-I used feedbackr to collect retrospective student perceptions on 18 June and 4 December 2026. Both questionnaires contained ten six-point Likert-type items (1 = strongly agree; 6 = strongly disagree, with no neutral category), a binary method-preference question and three open-text questions. The scaled items addressed task clarity, discussion, diversity of feedback, perspective-taking, constructive feedback, perceived carry-over and the experience of receiving feedback. The open questions invited students to explain their preference, describe later influences and suggest improvements.
+I used feedbackr to collect retrospective student perceptions on 18 June and 4 December 2026. Both questionnaires addressed the same ten constructs with wording referring to the respective teaching sequence. Both questionnaires contained ten six-point Likert-type items (1 = strongly agree; 6 = strongly disagree, with no neutral category), a binary method-preference question and three open-text questions. The scaled items addressed task clarity, discussion, diversity of feedback, perspective-taking, constructive feedback, perceived carry-over and the experience of receiving feedback. The open questions invited students to explain their preference, describe later influences and suggest improvements.
 
 Each scaled item received 18 votes in each cohort, yielding 180 item responses per cohort and 360 in total. The preference question received 17 votes in summer and 18 in winter. The three open questions yielded 22 summer and 37 winter text entries, respectively, including six placeholder entries. The remaining 53 entries include both positive and critical observations; they do not represent 53 distinct individuals.
 
@@ -160,15 +162,17 @@ The survey also included three open questions: (1) **“Please briefly explain y
 
 ### 2.4 Data analysis
 
-I describe the distribution of all six response categories for each item and compare the proportions of votes indicating at least some agreement (categories 1–3) and stronger agreement (categories 1–2). The overall agreement figure pools the ten item frequencies within each cohort; it is not an individual-level composite scale. I also examine the binary preference responses separately, since preference is conceptually distinct from perceived benefits. The dot–box plots reconstruct item-level observations from the category frequencies, not linked respondent records. Given the ordinal scale, the distributions and medians are the primary summaries; arithmetic means are included only as descriptive markers in the existing figure.
+I describe the full six-category response distribution separately for each cohort and each item. Categories 1–3 indicate at least some agreement and categories 1–2 indicate stronger agreement. Pooled item frequencies are descriptive summaries, not individual-level composite scores; ten votes from the same participant must not be treated as ten independent observations. Binary method preference is a separate outcome. The dot–box plots reconstruct item-level observations from category frequencies, not linked respondent records. Given the ordinal scale, distributions and medians are the primary summaries; arithmetic means are retained only as descriptive markers in the existing figure.
 
-I group open-text responses by recurring ideas to supplement the quantitative results and explore possible explanations. This is a preliminary interpretive reading, not a completed formal thematic analysis or an estimate of theme prevalence. The analysis is descriptive and exploratory; no causal effects or statistically independent repeated measures are inferred.
+As a post hoc sensitivity analysis, I computed two-sided exact permutation tests using the Mann–Whitney rank-sum statistic with midranks for ties, separately for each of the ten items. The permutation distribution was calculated by weighting all feasible allocations of pooled category counts by their multivariate hypergeometric probabilities; the two-sided p-value is the probability of a rank-sum deviation at least as large as observed. The test addresses a null of exchangeable response distributions, not a difference in medians or an intervention effect (see Karch, 2021). I report the ordinal probability of superiority, P(WS score &lt; SS score) + 0.5 P(tie), as a descriptive effect measure; 0.50 indicates no net ordinal advantage, and scores of 1 indicate strongest agreement. For preference, I used a two-sided Fisher exact test and a Newcombe 95% confidence interval for the difference between independent proportions (Newcombe, 1998). Holm (1979) adjustment was applied across the 11 exploratory tests. The tests and interval condition on independent, exchangeable observations as appropriate to each null; shared classroom context and the non-equivalent design limit inference. They do not establish equivalence, isolate language or exposure effects, or generalize to other courses.
+
+I group open-text responses by recurring ideas to supplement the quantitative results and explore possible explanations. This is a preliminary interpretive reading, not a completed formal thematic analysis or an estimate of theme prevalence. The two evidence streams are integrated at the interpretation level; a more systematic mixed-methods joint display and qualitative follow-up are planned (Fetters et al., 2013). No causal effects or statistically independent repeated measures are inferred.
 
 ## 3. Results {#results}
 
 ### 3.1 Overall response patterns and preference
 
-Agreement across the ten scaled items was high in both cohorts: 152 of 180 votes (84.4%) in summer and 156 of 180 (86.7%) in winter. Stronger agreement rose from 95/180 (52.8%) to 104/180 (57.8%), whereas the proportion choosing the strongest category decreased from 42/180 (23.3%) to 27/180 (15.0%). Figure 3 shows the full distributions; Figure 4 distinguishes the levels of agreement and preference.
+In the summer cohort, 152/180 item votes (84.4%) indicated at least some agreement, 95/180 (52.8%) stronger agreement, and 42/180 (23.3%) the strongest response category. In the winter cohort, the corresponding counts were 156/180 (86.7%), 104/180 (57.8%) and 27/180 (15.0%). Figures 3 and 4 present these cohort-specific distributions and summaries. They are descriptive and do not represent individual change or estimates of intervention effects.
 
 {% include figure.liquid loading="lazy" path="assets/img/role_cards_2026/01_likert_distributions.png" title="Full Likert response distributions by cohort" class="img-fluid rounded z-depth-1 mb-4" %}
 
@@ -178,7 +182,7 @@ Agreement across the ten scaled items was high in both cohorts: 152 of 180 votes
 
 <p class="figure-note">Figure 4. Overall agreement, stronger agreement, strongest agreement and preference across the two cohorts. The preference denominator differs from the pooled item-response denominator.</p>
 
-Most preference responses favoured the role-card format in both cohorts, but the proportion was lower in winter: 15/17 (88.2%) compared with 13/18 (72.2%). Across both cohorts, 28/35 preference responses (80.0%) favoured the cards. The decline of 16.0 percentage points in preference occurred alongside a small increase in pooled agreement.
+In the summer cohort, 15/17 preference responses (88.2%) favoured the role-card format. In the winter cohort, 13/18 (72.2%) favoured the format. Across the two evaluations, 28/35 preference responses (80.0%) favoured the cards. The observed winter-minus-summer difference was −16.0 percentage points (Newcombe 95% CI −40.6 to +11.2 percentage points; Fisher exact p = .402, unadjusted). Under the test assumptions, the data do not establish a difference; neither do they demonstrate equivalence. The interval does not account for shared classroom context or confounding.
 
 {% include figure.liquid loading="lazy" path="assets/img/role_cards_2026/03_method_preference.png" title="Method preference: summer and winter 2026" class="img-fluid rounded z-depth-1 mb-4" %}
 
@@ -194,7 +198,7 @@ Task clarity (Q1) received agreement from 17/18 summer and 18/18 winter votes. S
 
 ### 3.3 Receiving feedback: perceived differences and usefulness
 
-In both cohorts, 16/18 votes (88.9%) endorsed noticing a difference in the questions or feedback received while presenting (Q9). Stronger agreement rose from 9/18 (50.0%) to 13/18 (72.2%). Perceived specificity and usefulness (Q10) received agreement from 15/18 (83.3%) in both cohorts, while stronger agreement declined from 10/18 (55.6%) to 8/18 (44.4%). The two items therefore describe different response patterns: recognizing a difference and perceiving more useful feedback are not the same measure.
+In both cohorts, 16/18 votes (88.9%) endorsed noticing a difference in the questions or feedback received while presenting (Q9). Stronger agreement accounted for 9/18 summer votes (50.0%) and 13/18 winter votes (72.2%). Perceived specificity and usefulness (Q10) received agreement from 15/18 (83.3%) in each cohort; stronger agreement accounted for 10/18 summer votes (55.6%) and 8/18 winter votes (44.4%). Recognizing a difference and perceiving more useful feedback are distinct judgments.
 
 {% include figure.liquid loading="lazy" path="assets/img/role_cards_2026/04_dot_box_distributions.png" title="Dot plots with overlaid boxplots" class="img-fluid rounded z-depth-1 mb-4" %}
 
@@ -202,7 +206,7 @@ In both cohorts, 16/18 votes (88.9%) endorsed noticing a difference in the quest
 
 ### 3.4 Perceived internalization and transfer
 
-Compared with the immediate experience of perspective-taking, perceived carry-over to later sessions without cards was less consistent. Recall of role perspectives (Q7) received agreement from 11/18 summer and 12/18 winter votes (23/36, 63.9%, pooled). Positive influence on later questions or feedback (Q8) was endorsed by 13/18 and 14/18 (27/36, 75.0%, pooled). Stronger agreement decreased by one vote on each of these items in winter.
+Recall of role perspectives (Q7) received agreement from 11/18 summer votes (61.1%) and 12/18 winter votes (66.7%). Perceived positive influence on later questions or feedback (Q8) was endorsed by 13/18 summer votes (72.2%) and 14/18 winter votes (77.8%). Stronger agreement accounted for 5/18 and 4/18 votes on Q7 and 8/18 and 7/18 votes on Q8, respectively. The transfer items had fewer agreement votes than the two immediate perspective-taking items (Q4 and Q5) within each cohort. These items address different constructs; their aggregate responses are not paired and cannot establish individual transfer or a loss of competence.
 
 {% include figure.liquid loading="lazy" path="assets/img/role_cards_2026/06_internalization_transfer.png" title="Immediate experience versus internalization and transfer" class="img-fluid rounded z-depth-1 mb-4" %}
 
@@ -237,6 +241,31 @@ Earlier student feedback documented in my Teaching Portfolio included the observ
 
 Other winter responses described a trade-off: focusing on the assigned role could reduce attention to the presentation as a whole, while potentially benefiting the presenting group. Some students wanted the prompts to be optional; others suggested assigning or rotating roles more systematically to involve everyone. These contrasting accounts show that there was no single uniform preference for how the method should be facilitated.
 
+### 3.6 Exploratory statistical contrasts
+
+None of the ten item-level exact permutation tests or the preference test yielded p &lt; .05, either before or after Holm adjustment. The sample sizes are small, and non-significant results do not demonstrate equivalent response distributions. The following table is retained as a sensitivity analysis, not a confirmatory comparison of teaching sequences or course languages.
+
+<details class="participant-feedback" markdown="1">
+<summary><strong>Show exploratory tests and ordinal effect measures</strong></summary>
+
+| Item | Ordinal superiority (WS relative to SS) | Exact p | Holm-adjusted p |
+|---|---:|---:|---:|
+| Q1 | .562 | .548 | 1.000 |
+| Q2 | .492 | .941 | 1.000 |
+| Q3 | .465 | .618 | 1.000 |
+| Q4 | .526 | .786 | 1.000 |
+| Q5 | .534 | .738 | 1.000 |
+| Q6 | .461 | .668 | 1.000 |
+| Q7 | .498 | 1.000 | 1.000 |
+| Q8 | .468 | .741 | 1.000 |
+| Q9 | .591 | .330 | 1.000 |
+| Q10 | .431 | .471 | 1.000 |
+| Preference (Fisher exact) | — | .402 | 1.000 |
+
+*Ordinal superiority above .50 indicates more positive winter responses in pairwise ordinal comparisons, with ties receiving half weight. Values describe the observed samples, not causal effects. All tests are two-sided; individual-level independence and the relevant null-model assumptions are not established by the aggregate exports. The cohort, language and exposure sequence are inseparable in the present data.*
+
+</details>
+
 <details class="participant-feedback" markdown="1">
 <summary><strong>Appendix A — exact response frequencies</strong></summary>
 
@@ -264,9 +293,9 @@ The intervention was designed to address a discrepancy between the feedback stud
 
 The reported ability to formulate more targeted questions is consistent with the rationale for role-based feedback explored by Ching (2014). The inclusion of presentation-coaching roles also addresses the original request for advice on improving pitch delivery. From a feedback literacy perspective (Carless & Boud, 2018), however, giving a targeted comment is only one part of a larger process: students must also interpret, evaluate and act on feedback. The present evidence addresses perceived experiences, not competence acquisition or the uptake of feedback in revised presentations.
 
-### 4.2 Why preference and perceived benefit diverge
+### 4.2 Preference and perceived benefit as distinct judgments
 
-The winter cohort evaluated the scaled items slightly more positively overall but expressed a lower preference for the role-card method. Qualitative comments suggest a plausible explanation: the structure helps direct attention, yet some students wish to make spontaneous contributions or express their own views. Appreciating a scaffold and preferring its compulsory use are distinct judgments. Alternative explanations include cohort composition, pitch topics, timing and the number of sessions using the cards. The current comparison cannot identify the cause of the difference.
+In both cohorts, the item responses and the preference question describe different aspects of the experience. Qualitative comments suggest possible reasons why a student may appreciate structured prompts without wanting to use them in every discussion: the cards direct attention, yet some respondents wish to make spontaneous contributions or express their own views. This interpretation concerns the method, not an explanation established for the numerical difference between cohorts. Course language, language proficiency, cultural and educational backgrounds, group dynamics, pitch topics, timing and exposure frequency are plausible alternative explanations. Their separate contributions cannot be determined from the current evaluations.
 
 ### 4.3 A possible individual–collective attention trade-off
 
@@ -278,7 +307,7 @@ A particularly interesting possibility emerging from the qualitative comments is
 
 ### 4.4 From external prompts to autonomous feedback
 
-The transfer findings qualify the immediate positive evaluations. Although many responses indicate that role perspectives remained accessible or influenced later feedback, others describe the card as useful mainly when present. The small cohort differences and mixed qualitative accounts do not demonstrate that repeating the activity improves transfer. Drawing on scaffolding as an initial lens (Wood et al., 1976), the next question is how to design a transition from assigned perspectives to self-directed use: role selection, rotation, explicit reflection, and gradually removing prompts are candidate design principles. Their effectiveness still needs to be examined.
+The responses concerning later use of the role perspectives provide exploratory evidence about perceived carry-over, not demonstrated learning transfer. Some comments indicate that the perspectives remained accessible or influenced later feedback, while others describe the card as useful mainly when present. Drawing on scaffolding as an initial lens (Wood et al., 1976), the next question is how to design a transition from assigned perspectives to self-directed use: role selection, rotation, explicit reflection, and gradually removing prompts are candidate design principles. Their effectiveness still needs to be examined.
 
 ### 4.5 Implications for teaching practice
 
@@ -286,9 +315,9 @@ For the next iteration, I would retain the complementary stakeholder and pitch-c
 
 ### 4.6 Limitations and future research
 
-The evaluation involves two small course cohorts, different pitch topics and exposure patterns, retrospective self-report, and aggregate item frequencies. There is no randomized comparison, independent measure of feedback quality, linked individual learning trajectory or systematic observation of participation. The qualitative interpretation is preliminary. The winter results are interim; any additional voluntary responses will be documented separately before updating the comparison. The inquiry therefore cannot establish a causal effect, objectively measured competence gain or sustained transfer.
+The evaluation involves two small, non-equivalent course cohorts, different course languages, pitch topics and exposure patterns, retrospective self-report, and aggregate item frequencies. With one cohort per sequence, language, implementation and cohort context are confounded. There is no randomized comparison, independent measure of feedback quality, linked individual learning trajectory or systematic observation of participation. The qualitative interpretation is preliminary. The winter results are interim; any additional voluntary responses will be documented separately before updating the comparison. The exploratory tests do not resolve these design limitations, and the absence of statistical significance is not evidence of equivalence or of an absence of an effect.
 
-Further research should explore the conditions under which role prompts enable or constrain attention, whether complementary perspectives broaden the coverage of feedback at the group level, and how learners independently apply and act on feedback. Appropriate research-ethics and data-use clarification is required before further research data collection, quotation and publication. A qualitative follow-up could explain the differing experiences; future evaluation should also directly examine actual questions, feedback specificity, participation distribution and the application of feedback in subsequent pitches.
+Further research should explore the conditions under which role prompts enable or constrain attention, whether complementary perspectives broaden the coverage of feedback at the group level, and how learners independently apply and act on feedback. A further English-language cohort using A–B–A–B would provide a useful additional context for comparison, but replication across multiple cohorts in each language and implementation condition is needed to distinguish language and exposure from cohort effects. A prospective counterbalanced design with comparable pitch tasks, repeated anonymous participant-level measurements and direct observation of feedback could improve the study; carry-over and order effects should be anticipated rather than assumed absent. A qualitative follow-up could explore the role of language confidence, autonomy and feedback norms. Appropriate research-ethics and data-use clarification is required before further research data collection, quotation and publication.
 
 ## 5. Conclusion {#conclusion}
 
@@ -307,7 +336,7 @@ The original challenge was not simply to encourage more comments after student p
 | 5 | Qualitative follow-up on attention, autonomy, feedback and transfer | Planned, subject to ethics clarification |
 | 6 | Extend theoretical background and review comparable studies | In development |
 | 7 | Practice-oriented manuscript for the *Neues Handbuch Hochschullehre* | Draft in development |
-| 8 | Refined intervention and direct assessment of feedback practices | Proposed next iteration |
+| 8 | Refined intervention, replication in an English-language cohort and direct assessment of feedback practices | Proposed next iteration |
 | 9 | Potential international journal submission with a distinct contribution | Planned |
 
 The manuscript and additional study design will be developed privately. The public page presents the current descriptive evaluation and research direction, not a submitted or peer-reviewed paper. Potential outlets include *Entrepreneurship Education and Pedagogy*, *Journal of Management Education* and *Management Teaching Review*; fit and publication-overlap requirements will be checked before submission.
@@ -319,6 +348,16 @@ Carless, D., & Boud, D. (2018). The development of student feedback literacy: en
 Ching, Y.-H. (2014). Exploring the impact of role-playing on peer feedback in an online case-based learning activity. *International Review of Research in Open and Distance Learning, 15*(3), 292–311. [Article record](https://scholarworks.boisestate.edu/edtech_facpubs/99/)
 
 Faherty, A. (2015). Developing enterprise skills through peer-assessed pitch presentations. *Education + Training, 57*(3), 290–305. [https://doi.org/10.1108/ET-02-2014-0013](https://doi.org/10.1108/ET-02-2014-0013)
+
+Fetters, M. D., Curry, L. A., & Creswell, J. W. (2013). Achieving integration in mixed methods designs—principles and practice. *Health Services Research, 48*(6 Pt 2), 2134–2156. [https://doi.org/10.1111/1475-6773.12117](https://doi.org/10.1111/1475-6773.12117)
+
+Holm, S. (1979). A simple sequentially rejective multiple test procedure. *Scandinavian Journal of Statistics, 6*(2), 65–70. [https://www.jstor.org/stable/4615733](https://www.jstor.org/stable/4615733)
+
+Karch, J. D. (2021). Psychologists should use Brunner–Munzel's instead of Mann–Whitney's U test as the default nonparametric procedure. *Advances in Methods and Practices in Psychological Science, 4*(2). [https://doi.org/10.1177/2515245921999602](https://doi.org/10.1177/2515245921999602)
+
+McKenney, S., & Reeves, T. C. (2021). Educational design research: Portraying, conducting, and enhancing productive scholarship. *Medical Education, 55*(1), 82–92. [https://doi.org/10.1111/medu.14280](https://doi.org/10.1111/medu.14280)
+
+Newcombe, R. G. (1998). Interval estimation for the difference between independent proportions: Comparison of eleven methods. *Statistics in Medicine, 17*(8), 873–890. [PubMed](https://pubmed.ncbi.nlm.nih.gov/9595617/)
 
 Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry, 17*(2), 89–100. [https://doi.org/10.1111/j.1469-7610.1976.tb00381.x](https://doi.org/10.1111/j.1469-7610.1976.tb00381.x)
 
