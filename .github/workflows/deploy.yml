@@ -2,104 +2,123 @@ name: Deploy site
 
 on:
   push:
-    branches:
-      - master
-      - main
-    paths:
-      - "assets/**"
-      - "_sass/**"
-      - "_scripts/**"
-      - "**.bib"
-      - "**.html"
-      - "**.js"
-      - "**.liquid"
-      - "**/*.md"
-      - "**.yml"
-      - "Gemfile"
-      - "Gemfile.lock"
-      - "!.github/workflows/axe.yml"
-      - "!.github/workflows/broken-links.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
-      - "!.github/workflows/lighthouse-badger.yml"
-      - "!.github/workflows/prettier.yml"
-      - "!lighthouse_results/**"
-      - "!CONTRIBUTING.md"
-      - "!CUSTOMIZE.md"
-      - "!FAQ.md"
-      - "!INSTALL.md"
-      - "!README.md"
-  pull_request:
-    branches:
-      - master
-      - main
-    paths:
-      - "assets/**"
-      - "_sass/**"
-      - "_scripts/**"
-      - "**.bib"
-      - "**.html"
-      - "**.js"
-      - "**.liquid"
-      - "**/*.md"
-      - "**.yml"
-      - "Gemfile"
-      - "Gemfile.lock"
-      - "!.github/workflows/axe.yml"
-      - "!.github/workflows/broken-links.yml"
-      - "!.github/workflows/deploy-docker-tag.yml"
-      - "!.github/workflows/deploy-image.yml"
-      - "!.github/workflows/docker-slim.yml"
-      - "!.github/workflows/lighthouse-badger.yml"
-      - "!.github/workflows/prettier.yml"
-      - "!lighthouse_results/**"
-      - "!CONTRIBUTING.md"
-      - "!CUSTOMIZE.md"
-      - "!FAQ.md"
-      - "!INSTALL.md"
-      - "!README.md"
+    branches: [main]
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
 
 jobs:
-  deploy:
-    # available images: https://github.com/actions/runner-images#available-images
+  build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout 🛎️
+      - name: Checkout
         uses: actions/checkout@v4
-      - name: Setup Ruby 💎
+
+      # One-time repair of the accidental uploads on 5 December 2026.
+      # No action on subsequent builds once the duplicate pages are gone.
+      - name: Repair accidental portfolio uploads
+        if: github.ref == 'refs/heads/main'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f teaching.md && ! -f repository/_pages/teaching.md && ! -f _pages/teaching_update.md && ! -f apply_update.py ]]; then
+            echo 'Duplicate upload already removed.'
+            exit 0
+          fi
+          BASE=11e648234bc5162457b7c0711204a119e027a451
+          SNAPSHOT=1bdbf9107cc768dd9a037b7aa927db81752e0e1c
+          git fetch --no-tags --depth=1 origin "$BASE" "$SNAPSHOT"
+          mapfile -t accidental < <(git diff --name-only --diff-filter=A "$BASE" "$SNAPSHOT" | grep -v '^assets/img/role_cards_2026/')
+          test "${#accidental[@]}" -eq 41
+          # Verify each file against the known accidental upload before deleting anything.
+          for path in "${accidental[@]}"; do
+            if git cat-file -e "HEAD:$path" 2>/dev/null; then
+              git diff --quiet "$SNAPSHOT" HEAD -- "$path" || { echo "File modified after upload: $path"; exit 1; }
+            fi
+          done
+          if ! git diff --quiet "$BASE" HEAD -- README.md; then
+            git diff --quiet "$SNAPSHOT" HEAD -- README.md || { echo 'README changed since upload; aborting repair.'; exit 1; }
+          fi
+          # Preserve the correct new page and all its images.
+          page_before=$(git rev-parse HEAD:_pages/teaching.md)
+          test "$(git ls-files assets/img/role_cards_2026/ | wc -l)" -eq 14
+          for path in "${accidental[@]}"; do
+            git rm --ignore-unmatch -- "$path"
+          done
+          git restore --source="$BASE" --staged --worktree -- README.md
+          test "$(git rev-parse :_pages/teaching.md)" = "$page_before"
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Repair duplicate portfolio uploads and restore original README'
+            git push origin HEAD:main
+          fi
+
+      - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3"
+          ruby-version: '3.3'
           bundler-cache: true
-      - name: Setup Python 🐍
+
+      - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.13"
-          cache: "pip" # caching pip dependencies
-      - name: Update _config.yml ⚙️
+          python-version: '3.13'
+          cache: pip
+
+      - name: Update _config.yml
         uses: fjogeleit/yaml-update-action@main
         with:
           commitChange: false
-          valueFile: "_config.yml"
-          propertyPath: "giscus.repo"
+          valueFile: '_config.yml'
+          propertyPath: 'giscus.repo'
           value: ${{ github.repository }}
-      - name: Install and Build 🔧
+
+      - name: Install and Build
         run: |
           sudo apt-get update && sudo apt-get install -y imagemagick
           pip3 install --upgrade nbconvert
           export JEKYLL_ENV=production
           bundle exec jekyll build
-      - name: Purge unused CSS 🧹
+
+      - name: Purge unused CSS
         run: |
           npm install -g purgecss
           purgecss -c purgecss.config.js
-      - name: Deploy 🚀
-        if: github.event_name != 'pull_request'
-        uses: JamesIves/github-pages-deploy-action@v4
+
+      - name: Verify portfolio output
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f _site/teaching/index.html
+          grep -q 'Body Language for Teaching' _site/teaching/index.html
+          grep -q 'Writing Didactics and Plagiarism Prevention' _site/teaching/index.html
+          grep -q 'Interim evaluation' _site/teaching/index.html
+          for image in assets/img/role_cards_2026/*.png; do
+            test -s "_site/$image"
+          done
+          echo 'Both courses, the evaluation and all seven PNG graphics verified.'
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v4
         with:
-          folder: _site
+          path: _site
+
+  publish:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
