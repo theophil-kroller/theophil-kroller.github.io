@@ -36,7 +36,7 @@ details > summary { cursor: pointer; }
 
 [← Back to the Teaching Portfolio]({{ '/teaching/' | relative_url }})
 
-The Scholarship of Teaching and Learning (SoTL) connects my teaching practice with systematic inquiry. This page presents my current investigation as an evolving scholarly article, rather than a collection of evaluation charts.
+The Scholarship of Teaching and Learning (SoTL) connects teaching practice with systematic inquiry. The following working article documents the design, evaluation and iterative refinement of a peer-feedback intervention in entrepreneurship education.
 
 ## Role Cards in Entrepreneurship Education
 
@@ -54,7 +54,7 @@ The Scholarship of Teaching and Learning (SoTL) connects my teaching practice wi
   <a href="#references">References</a>
 </div>
 
-**Abstract.** Peer feedback after entrepreneurial pitches can offer students opportunities to improve their ideas and presentation skills, yet an open invitation to comment does not necessarily elicit specific, critical or diverse feedback. To address this classroom problem, I introduced role cards that assign complementary perspectives to audience members. Two exploratory course evaluations were conducted in an English-language summer cohort (A–B–B–B) and a German-language winter cohort (A–B–A–B), using ten six-point Likert-type items, a preference question and three open questions. Each cohort contributed 18 votes per scaled item. Agreement across items accounted for 84.4% of summer votes and 86.7% of winter votes. In each cohort, 88.9% of votes on each of the two perspective-taking items indicated agreement. Role cards were preferred by 15/17 summer respondents (88.2%) and 13/18 winter respondents (72.2%). Responses concerning later use without cards were heterogeneous. The open responses suggest possible tensions between focused individual attention, collective perspective diversity and freedom to contribute. The different cohorts, course languages and implementation sequences preclude attributing observed contrasts to any one factor. The findings inform the next design iteration; the development of autonomous feedback competence remains to be investigated.
+**Abstract.** Peer feedback after entrepreneurial pitches can offer students opportunities to improve their ideas and presentation skills, yet an open invitation to comment does not necessarily elicit specific, critical or diverse feedback. To address this problem, a role-card intervention was developed to assign complementary perspectives to audience members. Two exploratory course evaluations were conducted in an English-language summer cohort (A–B–B–B) and a German-language winter cohort (A–B–A–B), using ten six-point Likert-type items, a preference question and three open questions. Each cohort contributed 18 votes per scaled item. Agreement across items accounted for 84.4% of summer votes and 86.7% of winter votes. In each cohort, 88.9% of votes on each of the two perspective-taking items indicated agreement. Role cards were preferred by 15/17 summer respondents (88.2%) and 13/18 winter respondents (72.2%). Responses concerning later use without cards were heterogeneous. The open responses suggest possible tensions between focused individual attention, collective perspective diversity and freedom to contribute. The different cohorts, course languages and implementation sequences preclude attributing observed contrasts to any one factor. The findings inform the next design iteration; the development of autonomous feedback competence remains to be investigated.
 
 **Keywords:** entrepreneurship education; peer feedback; role cards; perspective-taking; feedback literacy; scaffolding
 
@@ -64,9 +64,9 @@ The Scholarship of Teaching and Learning (SoTL) connects my teaching practice wi
 
 Entrepreneurship education offers students opportunities to develop ideas, communicate them convincingly and revise them in response to questions from others. A pitch therefore serves two purposes: it allows the presenting team to communicate its venture concept, and it creates an opportunity for the audience to practise evaluating ideas and providing constructive feedback. The value of the activity depends in part on the quality of that exchange.
 
-In earlier iterations of our Entrepreneurship course at Graz University of Technology, my colleague and I regularly invited students to give feedback after their peers' presentations. I observed a recurring pattern: comments frequently remained at the level of general approval, such as “You did a good job.” Critical but constructive comments were rare, relatively few questions were asked, and the same students often participated in the discussion. Other audience members remained largely silent. At the same time, students expressed a wish during course feedback to receive more specific advice about how they could improve their presentations. These are retrospective teaching observations, not systematically measured baseline outcomes.
+In earlier iterations of the Entrepreneurship course at Graz University of Technology, students were regularly invited to provide feedback after their peers’ presentations. Classroom observations indicated a recurring pattern: comments frequently remained at the level of general approval, such as “You did a good job.” Critical but constructive comments were rare, relatively few questions were asked, and the same students often participated in the discussion. Other audience members remained largely silent. At the same time, students expressed a wish during course feedback to receive more specific advice about how they could improve their presentations. These are retrospective teaching observations, not systematically measured baseline outcomes.
 
-This discrepancy was the starting point for the intervention. How could I help students offer the kind of feedback that they themselves wanted to receive, without turning a peer discussion into a lecturer-led assessment? I wanted to encourage participation, make questions more diverse, and give students a legitimate reason to address areas for improvement rather than only praising their classmates.
+This discrepancy motivated the development of an intervention designed to facilitate the kind of feedback that students themselves wished to receive while preserving the peer-led character of the discussion. The intervention aimed to broaden participation, diversify questions and legitimize constructive criticism.
 
 ### 1.2 Theoretical background and rationale
 
@@ -78,7 +78,7 @@ These studies provide initial theoretical orientation. The more specific relatio
 
 ### 1.3 Research aim and questions
 
-I developed a role-card format that distributes different stakeholder and presentation-coaching perspectives across the audience. The intention was to support more lively and differentiated discussion while giving students concrete prompts for constructive criticism. The present evaluation explores how students experienced this intervention in two successive course cohorts.
+A role-card format was developed to distribute complementary stakeholder and presentation-coaching perspectives across the audience. The intervention aimed to facilitate active and differentiated discussion by providing concrete prompts for constructive criticism. The study examines students’ perceptions of the intervention in two successive course cohorts.
 
 The exploratory questions are: (1) How do students perceive the contribution of role cards to participation, perspective-taking and the feedback they give and receive? (2) How do students perceive the use of these perspectives in later sessions without cards? (3) What tensions between structured prompts and autonomous feedback emerge, and what implications do they have for the next teaching iteration?
 
@@ -86,19 +86,19 @@ The exploratory questions are: (1) How do students perceive the contribution of 
 
 ### 2.1 Teaching intervention: the role cards
 
-In the summer semester of 2026, I introduced cards that invite students to listen to a pitch from a defined perspective. Some cards represent stakeholders such as an investor, business angel, media reporter or potential customer. Others introduce the perspective of a rhetoric or pitch coach, deliberately directing attention towards presentation structure, delivery and communicative effectiveness. The latter roles respond directly to students' wish for feedback on how to improve their presentations.
+In the summer semester of 2026, role cards were introduced to guide students’ attention towards a defined perspective during peer presentations. Some cards represent stakeholders such as an investor, business angel, media reporter or potential customer. Others introduce the perspective of a rhetoric or pitch coach, deliberately directing attention towards presentation structure, delivery and communicative effectiveness. The latter roles respond directly to students' wish for feedback on how to improve their presentations.
 
 {% include figure.liquid loading="eager" path="assets/img/roleplay_feedback_cards3.png" title="Pitching Feedback Cards" class="img-fluid rounded z-depth-1 mb-4" %}
 
 <p class="figure-note">Figure 1. Examples of the role-card material used to guide peer feedback. Complementary prompts are distributed across the audience.</p>
 
-Students are encouraged to ask questions and formulate feedback from their assigned perspective. The card provides a concrete listening task and a basis for contributing to the discussion. The comparison condition is the existing open-feedback format, in which audience members are invited to contribute without assigned perspectives.
+Students were encouraged to ask questions and formulate feedback from their assigned perspective. Each card provided a defined listening task and a basis for contributing to the discussion. In the open-feedback condition, audience members were invited to contribute without assigned perspectives.
 
 ### 2.2 Evaluation design and implementation
 
-The format was evaluated in two successive Entrepreneurship course cohorts: an English-language summer course with international students and a German-language winter course. In summer, the role cards were introduced for the first pitch and not explicitly used in subsequent sessions. In winter, I used the cards in the first (business idea) and third (market analysis) pitch sessions, interspersed with open-feedback sessions. This iterative change was intended to provide another opportunity to practise the role perspectives and to explore perceived carry-over. The evaluation is an exploratory, two-cohort post-implementation study, not a randomized, counterbalanced or controlled experiment. Cohort membership, course language and implementation sequence vary together; the study does not identify their separate contributions.
+The format was evaluated in two successive Entrepreneurship course cohorts: an English-language summer course with international students and a German-language winter course. In summer, the role cards were introduced for the first pitch and not explicitly used in subsequent sessions. In winter, the cards were used in the first (business idea) and third (market analysis) pitch sessions, interspersed with open-feedback sessions. This iterative change was intended to provide another opportunity to practise the role perspectives and to explore perceived carry-over. The evaluation is an exploratory, two-cohort post-implementation study, not a randomized, counterbalanced or controlled experiment. Cohort membership, course language and implementation sequence vary together; the study does not identify their separate contributions.
 
-The inquiry is compatible with an Educational Design Research (EDR) orientation (McKenney & Reeves, 2021), in which authentic teaching problems motivate iterative design, evaluation and reflection. I use EDR as a framework for developing the next cycle, rather than claiming that the existing evaluations were prospectively designed as a complete EDR study.
+The research follows an Educational Design Research (EDR) orientation, emphasizing the iterative design, evaluation and refinement of educational interventions in authentic settings (McKenney & Reeves, 2021). EDR provides the overarching framework for the research programme; the two reported course evaluations constitute its initial exploratory evaluation cycles and were not prospectively designed as a complete EDR study.
 
 <div class="table-responsive">
 <table class="sotl-design" aria-label="Role card and open feedback sequence for summer and winter 2026">
@@ -113,7 +113,7 @@ The inquiry is compatible with an Educational Design Research (EDR) orientation 
 
 ### 2.3 Data collection
 
-I used feedbackr to collect retrospective student perceptions on 18 June and 4 December 2026. Both questionnaires addressed the same ten constructs with wording referring to the respective teaching sequence. Both questionnaires contained ten six-point Likert-type items (1 = strongly agree; 6 = strongly disagree, with no neutral category), a binary method-preference question and three open-text questions. The scaled items addressed task clarity, discussion, diversity of feedback, perspective-taking, constructive feedback, perceived carry-over and the experience of receiving feedback. The open questions invited students to explain their preference, describe later influences and suggest improvements.
+Retrospective student perceptions were collected using feedbackr on 18 June and 4 December 2026. Both questionnaires addressed the same ten constructs with wording referring to the respective teaching sequence. Both questionnaires contained ten six-point Likert-type items (1 = strongly agree; 6 = strongly disagree, with no neutral category), a binary method-preference question and three open-text questions. The scaled items addressed task clarity, discussion, diversity of feedback, perspective-taking, constructive feedback, perceived carry-over and the experience of receiving feedback. The open questions invited students to explain their preference, describe later influences and suggest improvements.
 
 Each scaled item received 18 votes in each cohort, yielding 180 item responses per cohort and 360 in total. The preference question received 17 votes in summer and 18 in winter. The three open questions yielded 22 summer and 37 winter text entries, respectively, including six placeholder entries. The remaining 53 entries include both positive and critical observations; they do not represent 53 distinct individuals.
 
@@ -162,11 +162,11 @@ The survey also included three open questions: (1) **“Please briefly explain y
 
 ### 2.4 Data analysis
 
-I describe the full six-category response distribution separately for each cohort and each item. Categories 1–3 indicate at least some agreement and categories 1–2 indicate stronger agreement. Pooled item frequencies are descriptive summaries, not individual-level composite scores; ten votes from the same participant must not be treated as ten independent observations. Binary method preference is a separate outcome. The dot–box plots reconstruct item-level observations from category frequencies, not linked respondent records. Given the ordinal scale, distributions and medians are the primary summaries; arithmetic means are retained only as descriptive markers in the existing figure.
+The full six-category response distributions were summarized separately for each cohort and item. Categories 1–3 indicate at least some agreement and categories 1–2 indicate stronger agreement. Pooled item frequencies are descriptive summaries, not individual-level composite scores; ten votes from the same participant must not be treated as ten independent observations. Binary method preference is a separate outcome. The dot–box plots reconstruct item-level observations from category frequencies, not linked respondent records. Given the ordinal scale, distributions and medians are the primary summaries; arithmetic means are included in the visualizations as supplementary descriptive markers.
 
-As a post hoc sensitivity analysis, I computed two-sided exact permutation tests using the Mann–Whitney rank-sum statistic with midranks for ties, separately for each of the ten items. The permutation distribution was calculated by weighting all feasible allocations of pooled category counts by their multivariate hypergeometric probabilities; the two-sided p-value is the probability of a rank-sum deviation at least as large as observed. The test addresses a null of exchangeable response distributions, not a difference in medians or an intervention effect (see Karch, 2021). I report the ordinal probability of superiority, P(WS score &lt; SS score) + 0.5 P(tie), as a descriptive effect measure; 0.50 indicates no net ordinal advantage, and scores of 1 indicate strongest agreement. For preference, I used a two-sided Fisher exact test and a Newcombe 95% confidence interval for the difference between independent proportions (Newcombe, 1998). Holm (1979) adjustment was applied across the 11 exploratory tests. The tests and interval condition on independent, exchangeable observations as appropriate to each null; shared classroom context and the non-equivalent design limit inference. They do not establish equivalence, isolate language or exposure effects, or generalize to other courses.
+As a post hoc exploratory analysis, two-sided exact permutation tests were conducted separately for each of the ten items using the Mann–Whitney rank-sum statistic with midranks for ties. The permutation distribution was calculated by weighting all feasible allocations of pooled category counts by their multivariate hypergeometric probabilities; the two-sided p-value is the probability of a rank-sum deviation at least as large as observed. The test addresses a null of exchangeable response distributions, not a difference in medians or an intervention effect (see Karch, 2021). The ordinal probability of superiority, P(WS score &lt; SS score) + 0.5 P(tie), was calculated as a descriptive effect measure; 0.50 indicates no net ordinal advantage, and scores of 1 indicate strongest agreement. Method preference was examined using a two-sided Fisher exact test. A Newcombe 95% confidence interval was calculated for the difference between independent proportions (Newcombe, 1998). Holm (1979) adjustment was applied across the 11 exploratory tests. The tests and interval condition on independent, exchangeable observations as appropriate to each null; shared classroom context and the non-equivalent design limit inference. They do not establish equivalence, isolate language or exposure effects, or generalize to other courses.
 
-I group open-text responses by recurring ideas to supplement the quantitative results and explore possible explanations. This is a preliminary interpretive reading, not a completed formal thematic analysis or an estimate of theme prevalence. The two evidence streams are integrated at the interpretation level; a more systematic mixed-methods joint display and qualitative follow-up are planned (Fetters et al., 2013). No causal effects or statistically independent repeated measures are inferred.
+Open-text responses were grouped according to recurring ideas to contextualize the quantitative findings and identify potential explanations. The analysis comprised preliminary interpretive categorization rather than formal thematic analysis or estimation of theme prevalence. Quantitative and qualitative findings were integrated at the interpretation level; a more systematic mixed-methods joint display and qualitative follow-up are planned (Fetters et al., 2013). No causal effects or statistically independent repeated measures are inferred.
 
 ## 3. Results {#results}
 
@@ -225,7 +225,7 @@ The open responses add detail to the numerical patterns. The preliminary reading
 | Structure and autonomy | Some preferred freedom to express their own views; role-specific searching could distract from the overall presentation. |
 | Implementation | Requests for clearer role descriptions, examples, more flexible use, a rotation system, time for open questions and wider participation. |
 
-Earlier student feedback documented in my Teaching Portfolio included the observation that the assigned role provided permission to offer critical feedback. I also recall this experience from the initial implementation. Its provenance should be distinguished from the two exported questionnaires; it is an illustrative teaching observation rather than a separately quantified survey finding.
+Student feedback documented in the Teaching Portfolio during the initial implementation indicated that assigned roles could legitimize the provision of critical feedback. This observation is drawn from earlier teaching documentation rather than the two questionnaire exports and is included as contextual qualitative evidence.
 
 <div class="participant-feedback" markdown="1">
 
@@ -243,7 +243,7 @@ Other winter responses described a trade-off: focusing on the assigned role coul
 
 ### 3.6 Exploratory statistical contrasts
 
-None of the ten item-level exact permutation tests or the preference test yielded p &lt; .05, either before or after Holm adjustment. The sample sizes are small, and non-significant results do not demonstrate equivalent response distributions. The following table is retained as a sensitivity analysis, not a confirmatory comparison of teaching sequences or course languages.
+None of the ten item-level exact permutation tests or the preference test yielded p &lt; .05, either before or after Holm adjustment. The sample sizes are small, and non-significant results do not demonstrate equivalent response distributions. The exploratory contrasts are reported below; they do not constitute a confirmatory comparison of teaching sequences or course languages.
 
 <details class="participant-feedback" markdown="1">
 <summary><strong>Show exploratory tests and ordinal effect measures</strong></summary>
@@ -289,7 +289,7 @@ None of the ten item-level exact permutation tests or the preference test yielde
 
 ### 4.1 Addressing the original teaching problem
 
-The intervention was designed to address a discrepancy between the feedback students gave and the feedback they wanted to receive. The evaluation offers encouraging but preliminary evidence: students generally perceived the cards as supporting perspective-taking, more varied feedback and livelier discussions. Earlier observations of a few students dominating discussions motivated the intervention, but the survey does not establish that participation was more evenly distributed or that the quality of actual feedback improved. These questions require direct observation.
+The intervention was designed to address a discrepancy between the feedback students gave and the feedback they wanted to receive. Responses from both cohorts indicate that students generally perceived the cards as supporting perspective-taking, more varied feedback and livelier discussions. Earlier observations of a few students dominating discussions motivated the intervention, but the survey does not establish that participation was more evenly distributed or that the quality of actual feedback improved. These questions require direct observation.
 
 The reported ability to formulate more targeted questions is consistent with the rationale for role-based feedback explored by Ching (2014). The inclusion of presentation-coaching roles also addresses the original request for advice on improving pitch delivery. From a feedback literacy perspective (Carless & Boud, 2018), however, giving a targeted comment is only one part of a larger process: students must also interpret, evaluate and act on feedback. The present evidence addresses perceived experiences, not competence acquisition or the uptake of feedback in revised presentations.
 
@@ -299,7 +299,7 @@ In both cohorts, the item responses and the preference question describe differe
 
 ### 4.3 A possible individual–collective attention trade-off
 
-A particularly interesting possibility emerging from the qualitative comments is what I provisionally call the *perspective-taking paradox*. Assigning a perspective may narrow the range of features an individual listener attends to while increasing depth within that perspective. If complementary roles are distributed across the audience and their observations are shared, collective feedback may cover a broader range of issues. Individual and collective breadth need not move in the same direction. This is a hypothesized mechanism, not a demonstrated paradox or a validated model.
+The qualitative findings suggest an individual–collective attentional trade-off, provisionally termed the *perspective-taking paradox*. Assigning a perspective may narrow the range of features an individual listener attends to while increasing depth within that perspective. If complementary roles are distributed across the audience and their observations are shared, collective feedback may cover a broader range of issues. Individual and collective breadth need not move in the same direction. This is a hypothesized mechanism, not a demonstrated paradox or a validated model.
 
 {% include figure.liquid loading="lazy" path="assets/img/role_cards_2026/07_perspective_taking_paradox.png" title="Hypothesized mechanism: focused versus distributed attention" class="img-fluid rounded z-depth-1 mb-4" %}
 
@@ -311,7 +311,7 @@ The responses concerning later use of the role perspectives provide exploratory 
 
 ### 4.5 Implications for teaching practice
 
-For the next iteration, I would retain the complementary stakeholder and pitch-coaching perspectives while providing clearer examples of questions and constructive comments. I would also reserve time for open questions beyond the assigned roles and consider rotating or offering a choice of prompts. A short reflection after the structured session could help students articulate what they noticed and how they might use that insight later without a card. These are proposed improvements informed by student feedback, not evaluated components of the current intervention.
+The findings inform three design principles for the next iteration: retention of complementary stakeholder and pitch-coaching perspectives with clearer examples of questions and constructive comments; dedicated time for open questions beyond assigned roles; and greater flexibility through role rotation or choice of prompts. A short reflection after the structured session could help students articulate what they noticed and how they might use that insight later without a card. These are proposed improvements informed by student feedback, not evaluated components of the current intervention.
 
 ### 4.6 Limitations and future research
 
@@ -361,14 +361,14 @@ Newcombe, R. G. (1998). Interval estimation for the difference between independe
 
 Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry, 17*(2), 89–100. [https://doi.org/10.1111/j.1469-7610.1976.tb00381.x](https://doi.org/10.1111/j.1469-7610.1976.tb00381.x)
 
-*Data source: aggregated feedbackr exports, 18 June and 4 December 2026. Initial literature framing; further full-text synthesis planned.*
+*Data source: aggregated feedbackr exports, 18 June and 4 December 2026. Theoretical integration is ongoing.*
 
 ## Supplementary material
 
 <details markdown="1">
 <summary><strong>Appendix B — original summer-semester figures (June 2026)</strong></summary>
 
-The first evaluation is retained as a historical record of the initial teaching iteration. Its quantitative figures describe the summer cohort only. The theme-count graphic is an exploratory summary of open responses, not a count of distinct students.
+The supplementary figures document the initial teaching iteration. Its quantitative figures describe the summer cohort only. The theme-count graphic is an exploratory summary of open responses, not a count of distinct students.
 
 {% include figure.liquid loading="lazy" path="assets/img/12_method_preference.png" title="Student preference for pitch feedback with role cards" class="img-fluid rounded z-depth-1 mb-4" %}
 
