@@ -34,6 +34,28 @@ This page documents my ongoing teaching-related inquiries, including the evaluat
 ### Current inquiry
 
 - [Role Cards in Entrepreneurship Education](#role-cards-in-entrepreneurship-education) — two course cohorts, summer and winter 2026; interim evaluation.
+- [Research Agenda & Publication Roadmap](#research-roadmap) — planned studies, theory development and manuscript progress.
+
+<span id="research-roadmap"></span>
+
+## Research Agenda & Publication Roadmap
+
+This inquiry develops iteratively, from a classroom intervention towards a more systematic investigation of peer-feedback practices. My current working question is how structured perspective-taking might support the development of autonomous feedback competence in entrepreneurship education.
+
+| Stage | Focus | Status |
+|---|---|---|
+| 1 | Design and implementation of role cards | Completed |
+| 2 | Summer 2026 evaluation | Completed |
+| 3 | Winter 2026 evaluation and cohort comparison | Interim results, 4 December 2026 |
+| 4 | Qualitative follow-up and exploration of transfer | Planned, subject to research-ethics clarification |
+| 5 | Theoretical integration: perspective-taking, scaffolding, feedback literacy and distributed attention | In development |
+| 6 | Practice-oriented manuscript for the *Neues Handbuch Hochschullehre* | Draft in development |
+| 7 | Further empirical study and potential international journal contribution | Planned |
+| 8 | Refined intervention and assessment of feedback practices without cards | Proposed next iteration |
+
+The next research steps are to examine when role prompts support or constrain individual attention, whether complementary roles broaden collective feedback, and under which conditions students independently apply these perspectives after the cards have been withdrawn. These are exploratory research questions, not established effects. Further data collection and publication will depend on appropriate research-ethics and data-use clarification.
+
+[Read the current evaluation and interpretation](#role-cards-in-entrepreneurship-education).
 
 ## Role Cards in Entrepreneurship Education
 {% include figure.liquid loading="eager" path="assets/img/roleplay_feedback_cards3.png" title="Pitching Feedback Cards" class="img-fluid rounded z-depth-1 mb-4" %} 
