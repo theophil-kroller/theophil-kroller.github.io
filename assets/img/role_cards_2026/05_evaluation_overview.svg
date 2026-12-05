@@ -166,7 +166,7 @@ L 612.28 96.374173
 L 612.28 108.539793 
 L 217.08 108.539793 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #216989"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #c59a18"/>
    </g>
    <g id="patch_4">
     <path d="M 217.08 110.567396 
@@ -174,7 +174,7 @@ L 622.68 110.567396
 L 622.68 122.733016 
 L 217.08 122.733016 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #b56c34"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #286b9e"/>
    </g>
    <g id="patch_5">
     <path d="M 217.08 147.064256 
@@ -182,7 +182,7 @@ L 464.08 147.064256
 L 464.08 159.229876 
 L 217.08 159.229876 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #216989"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #c59a18"/>
    </g>
    <g id="patch_6">
     <path d="M 217.08 161.257479 
@@ -190,7 +190,7 @@ L 487.48 161.257479
 L 487.48 173.423099 
 L 217.08 173.423099 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #b56c34"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #286b9e"/>
    </g>
    <g id="patch_7">
     <path d="M 217.08 197.754339 
@@ -198,7 +198,7 @@ L 326.28 197.754339
 L 326.28 209.919958 
 L 217.08 209.919958 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #216989"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #c59a18"/>
    </g>
    <g id="patch_8">
     <path d="M 217.08 211.947562 
@@ -206,7 +206,7 @@ L 287.28 211.947562
 L 287.28 224.113182 
 L 217.08 224.113182 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #b56c34"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #286b9e"/>
    </g>
    <g id="patch_9">
     <path d="M 217.08 248.444421 
@@ -214,7 +214,7 @@ L 630.021176 248.444421
 L 630.021176 260.610041 
 L 217.08 260.610041 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #216989"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #c59a18"/>
    </g>
    <g id="patch_10">
     <path d="M 217.08 262.637644 
@@ -222,7 +222,7 @@ L 555.08 262.637644
 L 555.08 274.803264 
 L 217.08 274.803264 
 z
-" clip-path="url(#p8e2ed28cfa)" style="fill: #b56c34"/>
+" clip-path="url(#p8e2ed28cfa)" style="fill: #286b9e"/>
    </g>
    <g id="text_11">
     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243849" x="616.96" y="105.216358" transform="rotate(-0 616.96 105.216358)">84.4%</text>
@@ -256,26 +256,26 @@ z
    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526273" x="7.2" y="43.460719" transform="rotate(-0 7.2 43.460719)">Two entrepreneurship cohorts · agreement and preference are distinct outcomes</text>
   </g>
   <g id="text_21">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526273" x="7.2" y="332.792719" transform="rotate(-0 7.2 332.792719)">Item ratings: 180 votes per term across 10 items (not 180 students). Preference: 17 summer / 18 winter votes.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526273" x="7.2" y="332.792719" transform="rotate(-0 7.2 332.792719)">Item ratings: 180 responses per cohort across 10 items. Preference: 17 in C1 / 18 in C2.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_17">
     <path d="M 395.3625 78.173 
 L 406.3625 78.173 
 L 417.3625 78.173 
-" style="fill: none; stroke: #216989; stroke-width: 8; stroke-linecap: square"/>
+" style="fill: none; stroke: #c59a18; stroke-width: 8; stroke-linecap: square"/>
    </g>
    <g id="text_22">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243849" x="426.1625" y="82.023" transform="rotate(-0 426.1625 82.023)">Summer 2026</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243849" x="426.1625" y="82.023" transform="rotate(-0 426.1625 82.023)">Cohort 1</text>
    </g>
    <g id="line2d_18">
     <path d="M 526.327812 78.173 
 L 537.327812 78.173 
 L 548.327812 78.173 
-" style="fill: none; stroke: #b56c34; stroke-width: 8; stroke-linecap: square"/>
+" style="fill: none; stroke: #286b9e; stroke-width: 8; stroke-linecap: square"/>
    </g>
    <g id="text_23">
-    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243849" x="557.127812" y="82.023" transform="rotate(-0 557.127812 82.023)">Winter 2026</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #243849" x="557.127812" y="82.023" transform="rotate(-0 557.127812 82.023)">Cohort 2</text>
    </g>
   </g>
  </g>
