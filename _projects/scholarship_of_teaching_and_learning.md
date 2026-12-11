@@ -38,7 +38,7 @@ details > summary { cursor: pointer; }
 
 [← Back to the Teaching Portfolio]({{ '/teaching/' | relative_url }})
 
-The Scholarship of Teaching and Learning (SoTL) connects teaching practice with systematic inquiry. The following working article documents the design, evaluation and iterative refinement of a peer-feedback intervention in entrepreneurship education.
+Note: This is a work-in progress article/writeup.
 
 ## Role Cards in Entrepreneurship Education
 
@@ -56,7 +56,7 @@ The Scholarship of Teaching and Learning (SoTL) connects teaching practice with 
   <a href="#references">References</a>
 </div>
 
-**Abstract.** Peer feedback after entrepreneurial pitches offers opportunities to refine business ideas and presentation skills. Classroom observations indicated that open feedback discussions frequently produced general praise rather than specific, constructive comments. A role-card intervention was developed to distribute complementary stakeholder and presentation-coaching perspectives across the audience. Two course cohorts were evaluated: Cohort 1 (English-language, summer 2026; A–B–B–B) and Cohort 2 (German-language, winter 2026; A–B–A–B). The questionnaire comprised ten six-point Likert-type items, a binary preference question and three open questions. Each cohort contributed 18 responses per scaled item. Agreement across the ten items accounted for 84.4% of item responses in Cohort 1 and 86.7% in Cohort 2. In both cohorts, 88.9% of responses to each of the two perspective-taking items indicated agreement. Role cards were preferred by 15/17 respondents (88.2%) in Cohort 1 and 13/18 (72.2%) in Cohort 2. Exploratory item-level and preference tests detected no statistically significant between-cohort differences (all unadjusted p-values ≥ .330). Qualitative responses indicated perceived benefits for focused questioning and perspective diversity, alongside concerns regarding autonomy and attention to the presentation as a whole. The results inform the iterative refinement of the intervention; effects on independent feedback competence remain to be established.
+**Abstract.** Peer feedback after entrepreneurial pitches offers opportunities to refine business ideas and presentation skills. Classroom observations indicated that open feedback discussions often produced general praise rather than specific, constructive comments. A role-card intervention was developed to distribute complementary stakeholder and presentation-coaching perspectives across the audience. Two course cohorts were evaluated: Cohort 1 (English-language, summer 2026; A–B–B–B) and Cohort 2 (German-language, winter 2026; A–B–A–B). The questionnaire comprised ten six-point Likert-type items, a binary preference question and three open questions. Each cohort contributed 18 responses per scaled item. Agreement across the ten items accounted for 84.4% of item responses in Cohort 1 and 86.7% in Cohort 2. In both cohorts, 88.9% of responses to each of the two perspective-taking items indicated agreement. Role cards were preferred by 15/17 respondents (88.2%) in Cohort 1 and 13/18 (72.2%) in Cohort 2. Exploratory item-level and preference tests detected no statistically significant between-cohort differences (all unadjusted p-values ≥ .330). Qualitative responses indicated perceived benefits for focused questioning and perspective diversity, alongside concerns regarding autonomy and attention to the presentation as a whole. The results inform the iterative refinement of the intervention; effects on independent feedback competence remain to be established.
 
 **Keywords:** entrepreneurship education; peer feedback; role cards; perspective-taking; feedback literacy; scaffolding
 
@@ -64,9 +64,9 @@ The Scholarship of Teaching and Learning (SoTL) connects teaching practice with 
 
 ### 1.1 The classroom problem
 
-Entrepreneurship education offers students opportunities to develop ideas, communicate them convincingly and revise them in response to questions from others. A pitch therefore serves two purposes: it allows the presenting team to communicate its venture concept, and it creates an opportunity for the audience to practise evaluating ideas and providing constructive feedback. The value of the activity depends in part on the quality of that exchange.
+Entrepreneurship education offers students opportunities to develop ideas, communicate them convincingly and revise them in response to questions from others. A pitch serves two purposes: it allows the presenting team to communicate its venture concept, and it creates an opportunity for the audience to practise evaluating ideas and providing constructive feedback. The value of the activity depends in part on the quality of that exchange.
 
-In earlier iterations of the Entrepreneurship course at Graz University of Technology, students were regularly invited to provide feedback after their peers’ presentations. Classroom observations indicated a recurring pattern: comments frequently remained at the level of general approval, such as “You did a good job.” Critical but constructive comments were rare, relatively few questions were asked, and the same students often participated in the discussion. Other audience members remained largely silent. At the same time, students expressed a wish during course feedback to receive more specific advice about how they could improve their presentations. These are retrospective teaching observations, not systematically measured baseline outcomes.
+In earlier iterations of the Entrepreneurship course at Graz University of Technology, students were regularly invited to provide feedback and ask questions after their peers’ presentations. Classroom observations indicated a recurring pattern: comments often remained at the level of general approval, such as “You did a good job.” Critical but constructive comments were rare, relatively few questions were asked, and the same students often participated in the discussion. Other audience members remained largely silent. At the same time, students expressed a wish during course feedback to receive more specific advice about how they could improve their presentations. These are retrospective teaching observations.
 
 This discrepancy motivated the development of an intervention designed to facilitate the kind of feedback that students themselves wished to receive while preserving the peer-led character of the discussion. The intervention aimed to broaden participation, diversify questions and legitimize constructive criticism.
 
@@ -74,9 +74,9 @@ This discrepancy motivated the development of an intervention designed to facili
 
 Peer assessment of pitches has already been explored as a means of developing enterprise skills (Faherty, 2015). More generally, feedback literacy concerns learners' ability to interpret feedback and use it to improve their work (Carless & Boud, 2018). For peer feedback, this raises an additional practical question: how can students learn to notice relevant features of a presentation and articulate useful observations for others?
 
-Role-taking offers one potential response. In an online case-based learning setting, Ching (2014) found that role-playing was associated with more frequent identification of problems in peer comments. Although that context differs from live entrepreneurship pitches, it suggests that giving learners a defined perspective may influence what they notice and comment on. The idea of scaffolding (Wood et al., 1976) provides a complementary lens: temporary support may help learners perform a task they would find more difficult independently. In the present setting, whether this support can be withdrawn without losing its perceived benefits is an open question, not an established effect.
+Role-taking offers one potential response. In an online case-based learning setting, Ching (2014) found that role-playing was associated with more frequent identification of problems in peer comments. Although that context differs from live entrepreneurship pitches, it suggests that giving learners a defined perspective may influence what they notice and comment on. The idea of scaffolding (Wood et al., 1976) provides a complementary lens: temporary support may help learners perform a task they would find more difficult independently. In the present setting, whether this support can be withdrawn without losing its perceived benefits is an open question.
 
-These studies provide initial theoretical orientation. The more specific relationship between role-guided attention, collective feedback coverage and independent transfer in live pitch discussions is the focus of the present exploratory inquiry; a systematic literature review is still needed before claiming a research gap.
+The above studies provide initial theoretical orientation. The more specific relationship between role-guided attention, collective feedback coverage and independent transfer in live pitch discussions is the focus of the present exploratory inquiry.
 
 ### 1.3 Research aim and questions
 
@@ -88,7 +88,7 @@ The exploratory questions are: (1) How do students perceive the contribution of 
 
 ### 2.1 Course context and learning activities
 
-The Entrepreneurship course at Graz University of Technology is organized around the development of a business idea in student teams. Theoretical input on entrepreneurship and venture development is followed by project-based working phases in which teams apply the concepts to their own business ideas. Four pitch sessions provide opportunities to present intermediate outcomes, receive peer feedback and refine the venture concept as the course progresses.
+The Entrepreneurship course at Graz University of Technology is organized around the development of a business idea in student teams. Theoretical lecture based input on entrepreneurship topics and venture development is followed by project-based working phases in which teams apply the concepts to their own business ideas. Four pitch sessions provide opportunities to present initial and intermediate outcomes, receive peer feedback and refine the venture concept as the course progresses.
 
 | Pitch | Focus | Project deliverables |
 |---|---|---|
@@ -105,7 +105,7 @@ In the summer semester of 2026, role cards were introduced to guide students’ 
 
 {% include figure.liquid loading="eager" path="assets/img/roleplay_feedback_cards3.png" title="Pitching Feedback Cards" class="img-fluid rounded z-depth-1 mb-4" %}
 
-<p class="figure-note">Figure 1. Examples of the role-card material used to guide peer feedback. Complementary prompts are distributed across the audience.</p>
+<p class="figure-note">Figure 1. Examples of the initial role-card material used to guide peer feedback. Complementary prompt cards are distributed across the audience.</p>
 
 Students were encouraged to ask questions and formulate feedback from their assigned perspective. Each card provided a defined listening task and a basis for contributing to the discussion. In the open-feedback condition, audience members were invited to contribute without assigned perspectives.
 
@@ -122,7 +122,7 @@ The research follows an Educational Design Research (EDR) orientation (McKenney 
 | Evaluation and reflection | Evaluation in Cohort 1, identification of areas for refinement, modification of the role-card exposure sequence for Cohort 2 and examination of students’ perceptions through quantitative and qualitative responses. |
 | Subsequent iteration (planned) | Refinement of prompts and facilitation, investigation of attention and autonomy, and prospective assessment of feedback practices with and without cards. |
 
-The practical objective is a reusable and adaptable peer-feedback format. The scientific objective is to develop an account of how role-guided attention, complementary perspectives and the gradual withdrawal of prompts may contribute to feedback competence. The current evaluations represent initial empirical cycles within this framework; the proposed mechanisms and design principles require further investigation.
+The practical objective is a reusable and adaptable peer-feedback format. The objective is to develop an account of how role-guided attention, complementary perspectives and the gradual withdrawal of prompts may contribute to feedback competence. The current evaluations represent initial empirical cycles within this framework; the proposed mechanisms and design principles require further investigation.
 
 <div class="table-responsive">
 <table class="sotl-design" aria-label="Role card and open feedback sequence for summer and winter 2026">
